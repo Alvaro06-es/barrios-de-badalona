@@ -52,7 +52,7 @@ class GestorRecursos:
     """Carga y expone las imágenes y sonidos de Multimedia."""
 
     def __init__(self, base: Path) -> None:
-        self.directorio = base / "Multimedia"
+        self.directorio = base
         if not self.directorio.is_dir():
             raise FileNotFoundError(f"No existe el directorio de recursos: {self.directorio}")
         self.imagenes = self._cargar_archivos((".jpg", ".png"))
